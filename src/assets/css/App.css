@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  background: #000;
+  color: white;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+}
+
+.content-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 0 6rem;
+}
+
+.page-grid {
+  display: flex;
+  width: 100%;
+  gap: 4rem;
+}
+
+.left-panel {
+  flex: 1;
+}
+
+.left-panel h1 {
+  font-size: 56px;
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+.left-panel strong {
+  font-weight: 600;
+}
+
+.primary-btn {
+  margin-top: 2rem;
+  padding: 12px 28px;
+  border-radius: 14px;
+  background: #e6f0ff;
+  color: #1a1a1a;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  gap: 2rem;
+}
+
+.feature-card {
+  width: 280px;
+  border-radius: 24px;
+  background: #1e2a33;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-image {
+  height: 180px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #2f3f4a, #3c4f5e);
+}
+
+.card-footer {
+  margin-top: 1rem;
+  text-align: center;
+  background: #3b434a;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+/* Bottom bar */
+.bottom-bar {
+  padding: 20px 6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tabs {
+  display: flex;
+  gap: 20px;
+}
+
+.tab {
+  cursor: pointer;
+  opacity: 0.6;
+  position: relative;
+}
+
+.tab.active {
+  opacity: 1;
+}
+
+.tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: #00d4ff;
+}
+
+.search-box input {
+  background: #1a1a1a;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 999px;
+  color: white;
+}
+
+.badge {
+  align-items: center;
+  background-color: #1666a8;
+  border-radius: 0.3em;
+  color: #fff;
+  display: inline-flex;
+  font-size: clamp(12px, 0.921vw, 14px);
+  font-weight: 600;
+  height: 2em;
+  justify-content: center;
+  line-height: 1;
+  padding: 0 0.8em 0.1em;
+}
+
+.cta-group {
+  margin-top: 2rem;
+  display: flex;
+  gap: 16px;
+}
+
+.ghost-btn {
+  padding: 12px 28px;
+  border-radius: 14px;
+  background: transparent;
+  border: 1px solid #444;
+  color: white;
+  cursor: pointer;
+}
+
+.cards-stack {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* // deletelater */
+.page-grid {
+  display: flex;
+  width: 100%;
+  gap: 4rem;
+}
+
+.left-panel {
+  flex: 1;
+}
+.right-panel {
+  flex: 1;
+  display: flex;
+  gap: 2rem;
+}

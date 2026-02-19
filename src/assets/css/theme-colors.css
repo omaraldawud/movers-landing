@@ -1,0 +1,57 @@
+:root {
+  /* Your custom color palette */
+  --custom-purple: #ba99ff;
+  --custom-yellow: #ffeb85;
+  --custom-green: #2b5547;
+  --custom-pink: #f4a3d9;
+}
+
+/* Background utilities */
+.bg-warning-custom {
+  background-color: var(--custom-yellow) !important;
+}
+
+.bg-primary-custom {
+  background-color: var(--custom-purple) !important;
+}
+
+.bg-success-custom {
+  background-color: var(--custom-green) !important;
+}
+
+.bg-danger-custom {
+  background-color: var(--custom-pink) !important;
+}
+
+/* Text utilities */
+.text-warning-custom {
+  color: var(--custom-yellow) !important;
+}
+
+.text-primary-custom {
+  color: var(--custom-purple) !important;
+}
+
+.text-success-custom {
+  color: var(--custom-green) !important;
+}
+
+.text-danger-custom {
+  color: var(--custom-pink) !important;
+}
+
+/* Optional: Border utilities */
+.border-warning-custom {
+  border-color: var(--custom-yellow) !important;
+}
+
+/* Optional: Button variants if you want Bootstrap-style buttons */
+.btn-warning-custom {
+  background-color: var(--custom-yellow);
+  border-color: var(--custom-yellow);
+  color: #000;
+}
+.btn-warning-custom:hover {
+  background-color: #e6d477; /* slightly darker */
+  border-color: #e6d477;
+}
